@@ -45,6 +45,7 @@ Aplicación web para gestionar finanzas personales.
 - Sin necesidad de crear una cuenta.
 
 🔗 [Ver repositorio](https://github.com/ruthrominav/monedita)
+![Monedita - Aplicación de finanzas personales](https://github.com/ruthrominav/monedita/blob/main/monedita.png?raw=true)
 
 #### 🎮 Misterio del Pombero
 Proyecto experimental de videojuego inspirado en el folclore paraguayo.
